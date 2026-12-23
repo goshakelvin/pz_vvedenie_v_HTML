@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Моя персональная веб-страница</title>
+    <style>
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            line-height: 1.6;
+            color: #1f2937;
+            background: #f8fafc;
+            max-width: 860px;
+            margin: 0 auto;
+            padding: 24px 16px 48px;
+        }
+        h1 {
+            color: #1d4ed8;
+            margin-bottom: 8px;
+        }
+        h2 {
+            color: #1e3a8a;
+            border-bottom: 2px solid #dbeafe;
+            padding-bottom: 4px;
+            margin-top: 40px;
+        }
+        h3 {
+            color: #334155;
+            margin-bottom: 4px;
+        }
+        a {
+            color: #2563eb;
+        }
+        .contents {
+            background: #eff6ff;
+            border: 1px solid #bfdbfe;
+            border-radius: 8px;
+            padding: 12px 20px;
+        }
+        .contents ul {
+            margin: 8px 0;
+        }
+        .about {
+            display: flex;
+            gap: 24px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .about img {
+            border-radius: 50%;
+            flex-shrink: 0;
+        }
+        .about-text {
+            flex: 1 1 320px;
+        }
+        .hobby-image {
+            display: block;
+            max-width: 100%;
+            height: auto;
+            border-radius: 12px;
+            margin: 16px 0;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            background: #ffffff;
+        }
+        th, td {
+            border: 1px solid #cbd5e1;
+            padding: 8px 12px;
+            text-align: left;
+        }
+        th {
+            background: #e0e7ff;
+        }
+        audio {
+            display: block;
+            margin: 12px 0;
+        }
+        .to-top {
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="top">Моя персональная веб-страница</h1>
+
+    <p>
+        Добро пожаловать на мою персональную страницу! Здесь я расскажу о себе,
+        своих увлечениях, любимых книгах и расписании дня.
+    </p>
+
+    <div class="contents">
+        <strong>Содержание страницы:</strong>
+        <ul>
+            <li><a href="#about">О себе</a></li>
+            <li><a href="#hobbies">Мои увлечения</a></li>
+            <li><a href="#books">Мои любимые книги</a></li>
+            <li><a href="#schedule">Расписание дня</a></li>
+            <li><a href="#audio">Аудиозапись</a></li>
+            <li><a href="#contacts">Контакты</a></li>
+        </ul>
+    </div>
+
+    <div id="about">
+        <h2>О себе</h2>
+
+        <div class="about">
+            <img src="assets/images/avatar.svg" alt="Портрет автора страницы" width="180" height="180">
+            <div class="about-text">
+                <p>
+                    Привет! Я студент, увлечённый информационными технологиями и
+                    веб-разработкой. Мне нравится разбираться в том, как устроены
+                    сайты, и создавать собственные страницы с нуля.
+                </p>
+                <p>
+                    HTML стал первым шагом в мир веб-технологий: он позволяет
+                    превратить обычный текст в структурированный документ, который
+                    понимает любой браузер.
+                </p>
+            </div>
+        </div>
+
+        <h3>Образование</h3>
+        <p>
+            Я обучаюсь по направлению, связанному с информационными технологиями.
+            В рамках учёбы изучаю основы вёрстки, алгоритмы и современные
+            инструменты разработки.
+        </p>
+
+        <h3>Мои цели</h3>
+        <p>
+            В ближайшей перспективе я хочу уверенно освоить HTML, CSS и JavaScript,
+            а затем научиться создавать полноценные адаптивные веб-приложения.
+        </p>
+
+        <p class="to-top"><a href="#top">Наверх</a></p>
+    </div>
+
+    <div id="hobbies">
+        <h2>Мои увлечения</h2>
+
+        <p>
+            В свободное время я стараюсь совмещать занятия, связанные с технологиями
+            и активным отдыхом. Особенно мне нравятся походы в горы: они дают
+            возможность отвлечься от компьютера и получить новые впечатления.
+        </p>
+
+        <img class="hobby-image" src="assets/images/hobby.svg" alt="Горы, озеро и солнце - иллюстрация к разделу об увлечениях" width="640" height="360">
+
+        <h3>Чем я занимаюсь в свободное время</h3>
+        <ul>
+            <li>Программирование и веб-разработка</li>
+            <li>Чтение книг</li>
+            <li>Фотография</li>
+            <li>Путешествия и походы</li>
+            <li>Настольные игры</li>
+        </ul>
+
+        <p class="to-top"><a href="#top">Наверх</a></p>
+    </div>
+
+    <div id="books">
+        <h2>Мои любимые книги</h2>
+
+        <p>
+            Ниже приведён список книг, которые произвели на меня наибольшее
+            впечатление. Я стараюсь читать каждый день, хотя бы по несколько страниц.
+        </p>
+
+        <ol>
+            <li>«Мастер и Маргарита» - М. А. Булгаков</li>
+            <li>«Преступление и наказание» - Ф. М. Достоевский</li>
+            <li>«Гарри Поттер и философский камень» - Дж. К. Роулинг</li>
+            <li>«1984» - Дж. Оруэлл</li>
+            <li>«Маленький принц» - Антуан де Сент-Экзюпери</li>
+        </ol>
+
+        <p class="to-top"><a href="#top">Наверх</a></p>
+    </div>
+
+    <div id="schedule">
+        <h2>Расписание дня</h2>
+
+        <p>
+            Мой обычный учебный день выглядит примерно так:
+        </p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Время</th>
+                    <th>Занятие</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>07:30</td>
+                    <td>Подъём и зарядка</td>
+                </tr>
+                <tr>
+                    <td>08:30</td>
+                    <td>Завтрак и дорога на учёбу</td>
+                </tr>
+                <tr>
+                    <td>09:30 - 14:00</td>
+                    <td>Занятия</td>
+                </tr>
+                <tr>
+                    <td>14:30</td>
+                    <td>Обед и отдых</td>
+                </tr>
+                <tr>
+                    <td>16:00 - 18:00</td>
+                    <td>Самостоятельная работа и практика по HTML</td>
+                </tr>
+                <tr>
+                    <td>19:00</td>
+                    <td>Ужин и прогулка</td>
+                </tr>
+                <tr>
+                    <td>21:00</td>
+                    <td>Чтение книги</td>
+                </tr>
+                <tr>
+                    <td>23:30</td>
+                    <td>Сон</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <p class="to-top"><a href="#top">Наверх</a></p>
+    </div>
+
+    <div id="audio">
+        <h2>Аудиозапись</h2>
+
+        <p>
+            А это короткая мелодия, которая помогает мне сосредоточиться во время
+            работы за компьютером. Нажмите кнопку воспроизведения, чтобы её послушать.
+        </p>
+
+        <audio controls>
+            <source src="assets/audio/melody.wav" type="audio/wav">
+            Ваш браузер не поддерживает воспроизведение аудио.
+        </audio>
+
+        <p class="to-top"><a href="#top">Наверх</a></p>
+    </div>
+
+    <div id="contacts">
+        <h2>Контакты</h2>
+
+        <p>
+            Связаться со мной можно по электронной почте:
+            <a href="mailto:student@example.com">student@example.com</a>.
+        </p>
+        <p>
+            Полезный внешний ресурс, которым я пользуюсь при изучении HTML, -
+            <a href="https://developer.mozilla.org/ru/docs/Web/HTML" target="_blank" rel="noopener noreferrer">справочник MDN Web Docs</a>.
+        </p>
+
+        <p class="to-top"><a href="#top">Наверх</a></p>
+    </div>
+</body>
+</html>
