@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Веб-старт - семантическая разметка HTML5</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            line-height: 1.6;
+            color: #1f2937;
+            background: #f1f5f9;
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        .container {
+            width: 100%;
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 0 16px;
+        }
+        header {
+            background: linear-gradient(135deg, #1d4ed8, #6d28d9);
+            color: #ffffff;
+            padding: 20px 0;
+        }
+        .header-inner {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+        header img {
+            flex-shrink: 0;
+        }
+        .site-name {
+            font-size: 1.6em;
+            font-weight: 700;
+            margin: 0;
+            line-height: 1.2;
+        }
+        .tagline {
+            margin: 2px 0 0;
+            opacity: 0.85;
+            font-size: 0.95em;
+        }
+        nav {
+            background: #1e3a8a;
+        }
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+        }
+        nav a {
+            display: block;
+            color: #dbeafe;
+            text-decoration: none;
+            padding: 12px 18px;
+            font-weight: 600;
+        }
+        nav a:hover,
+        nav a:focus,
+        nav a[aria-current="page"] {
+            background: #2563eb;
+            color: #ffffff;
+        }
+        main {
+            flex: 1;
+            padding: 32px 0;
+        }
+        section {
+            background: #ffffff;
+            border: 1px solid #cbd5e1;
+            border-radius: 12px;
+            padding: 24px;
+            margin-bottom: 24px;
+            box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+        }
+        section h2 {
+            color: #1d4ed8;
+            margin-top: 0;
+        }
+        footer {
+            background: #0f172a;
+            color: #cbd5e1;
+            padding: 24px 0;
+            margin-top: 16px;
+        }
+        footer p {
+            margin: 4px 0;
+        }
+        footer a {
+            color: #93c5fd;
+        }
+        address {
+            font-style: normal;
+            margin: 8px 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container header-inner">
+            <img src="assets/images/logo.svg" alt="Логотип сайта «Веб-старт»" width="56" height="56">
+            <div>
+                <p class="site-name">Веб-старт</p>
+                <p class="tagline">Учебный сайт о современных веб-технологиях</p>
+            </div>
+        </div>
+    </header>
+
+    <nav aria-label="Основная навигация">
+        <div class="container">
+            <ul>
+                <li><a href="#" aria-current="page">Главная</a></li>
+                <li><a href="#">Статьи</a></li>
+                <li><a href="#">О проекте</a></li>
+                <li><a href="#">Контакты</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section id="html">
+            <h2>HTML - язык гипертекстовой разметки</h2>
+            <p>
+                HTML является основой любой веб-страницы. Он описывает структуру
+                документа: заголовки, абзацы, списки, таблицы, ссылки и
+                мультимедийные элементы. Браузер читает HTML-код и отображает
+                содержимое страницы в удобном для пользователя виде.
+            </p>
+            <p>
+                Семантические теги HTML5, такие как <code>header</code>,
+                <code>nav</code>, <code>main</code>, <code>section</code> и
+                <code>footer</code>, делают разметку понятной не только человеку,
+                но и поисковым системам, а также программам для чтения с экрана.
+            </p>
+        </section>
+
+        <section id="css">
+            <h2>CSS - каскадные таблицы стилей</h2>
+            <p>
+                CSS отвечает за внешний вид веб-страницы: цвета, шрифты, отступы,
+                расположение блоков и адаптивность для разных размеров экрана.
+                Благодаря разделению структуры и оформления один и тот же
+                HTML-документ можно легко оформить в разных стилях.
+            </p>
+            <p>
+                С помощью медиазапросов и гибких сеток CSS позволяет создавать
+                удобные страницы, которые одинаково хорошо выглядят и на
+                настольном компьютере, и на смартфоне.
+            </p>
+        </section>
+
+        <section id="javascript">
+            <h2>JavaScript - язык программирования для веба</h2>
+            <p>
+                JavaScript добавляет страницам интерактивность: обрабатывает клики
+                и ввод пользователя, проверяет формы, загружает данные без
+                перезагрузки страницы и управляет анимацией.
+            </p>
+            <p>
+                Вместе HTML, CSS и JavaScript образуют основу современной
+                веб-разработки: HTML задаёт структуру, CSS - оформление, а
+                JavaScript - поведение страницы.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p><strong>Контакты</strong></p>
+            <address>
+                Электронная почта:
+                <a href="mailto:info@example.com">info@example.com</a><br>
+                Телефон: <a href="tel:+70000000000">+7 (000) 000-00-00</a>
+            </address>
+            <p>© 2026 Учебный сайт «Веб-старт». Все права защищены.</p>
+        </div>
+    </footer>
+</body>
+</html>
