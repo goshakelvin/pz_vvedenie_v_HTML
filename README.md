@@ -25,7 +25,7 @@ html-practice/
 1. Клонируйте репозиторий:
 
    ```
-   git clone <ссылка на репозиторий>
+   git clone https://github.com/goshakelvin/pz_vvedenie_v_HTML.git
    ```
 
 2. Откройте файл `index.html` в любом браузере
